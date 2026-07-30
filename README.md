@@ -1,32 +1,96 @@
-# React + TypeScript + Vite
+# Yash Gupta | Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern developer portfolio showcasing my work in **AI Engineering, Full Stack Development, Automation, and Machine Learning**.
 
-Currently, two official plugins are available:
+🌐 **Live Website:** https://theyashcodes.is-a.dev
+*(Replace with your final domain if different.)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This portfolio highlights projects, technical skills, and experience focused on building AI-powered applications and scalable web solutions.
 
-## Expanding the Oxlint configuration
+It serves as a central place to explore my work, view live projects, and connect with me.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+---
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Features
+
+- Responsive modern UI
+- Smooth animations and transitions
+- Project showcase
+- Technical skills section
+- Experience timeline
+- Resume download
+- Contact section
+- Optimized for desktop and mobile
+
+---
+
+## Tech Stack
+
+### Frontend
+
+- React
+- JavaScript
+- HTML5
+- CSS3
+
+### Libraries
+
+- AOS
+- Vanilla Tilt
+- Lucide Icons
+
+### Deployment
+
+- Vercel
+
+---
+
+## Featured Projects
+
+- 🤖 Multi-modal RAG for Technical Support
+- 🛡️ Sentinel AI
+- ⚡ AI Lead Generation Automation
+- 🌱 Smart Agriculture Intelligence System
+- 🌿 Smart Plant Monitoring System
+
+---
+
+## Local Setup
+
+Clone the repository
+
+```bash
+git clone https://github.com/theyashcodes/portfolio.git
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Install dependencies
+
+```bash
+npm install
+```
+
+Run locally
+
+```bash
+npm run dev
+```
+
+---
+
+## Contact
+
+**Yash Gupta**
+
+- GitHub: https://github.com/theyashcodes
+- LinkedIn: *(Add your LinkedIn URL)*
+- Portfolio: https://theyashcodes.is-a.dev
+
+---
+
+## License
+
+This project is available for educational and personal portfolio purposes.
