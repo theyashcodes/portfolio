@@ -2,8 +2,7 @@
 
 A modern developer portfolio showcasing my work in **AI Engineering, Full Stack Development, Automation, and Machine Learning**.
 
-🌐 **Live Website:** https://theyashcodes.is-a.dev
-*(Replace with your final domain if different.)*
+🌐 **Live Website:** https://theyashcodes.vercel.app/
 
 ---
 
